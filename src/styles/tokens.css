@@ -18,7 +18,7 @@
     --color-warning-border: #68532e;
     --color-danger-ink: #ff9d98;
     --color-danger-on-dark: #ffb3a9;
-    --color-border: #29383b;
+    --color-border: #223034;
     --color-border-control: #56676b;
     --color-focus: #d9f06a;
     --color-focus-dark: #d9f06a;
@@ -36,9 +36,11 @@
     --space-7: 48px;
     --space-8: 64px;
     --space-9: 96px;
-    --radius-control: 0px;
-    --radius-panel: 0px;
-    --radius-stage: 0px;
+    --radius-control: 999px;
+    --radius-field: 14px;
+    --radius-well: 16px;
+    --radius-panel: 24px;
+    --radius-stage: 28px;
     --control-height: 48px;
     --control-padding: 18px;
   }

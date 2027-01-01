@@ -20,7 +20,7 @@
   ::selection { background: var(--color-accent); color: var(--color-accent-ink); }
   .icon { width: 18px; height: 18px; flex: 0 0 auto; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-  .skip-link { position: fixed; left: 16px; top: 12px; z-index: 20; transform: translateY(-160%); padding: 12px 16px; background: var(--color-accent); color: var(--color-accent-ink); border-radius: 0; opacity: 0; pointer-events: none; }
+  .skip-link { position: fixed; left: 16px; top: 12px; z-index: 20; transform: translateY(-160%); padding: 12px 16px; background: var(--color-accent); color: var(--color-accent-ink); opacity: 0; pointer-events: none; }
   .skip-link:focus:not(:focus-visible) { transform: translateY(-160%); }
   .skip-link:focus-visible { transform: none; opacity: 1; pointer-events: auto; }
   :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
@@ -29,7 +29,7 @@
   .lede { max-width: 60ch; color: var(--color-text-muted); font-size: 17px; line-height: 1.55; }
   .plain-copy { color: var(--color-text-muted); }
   .wrap-anywhere, .address-block code, .handoff-preview code, dd { overflow-wrap: anywhere; }
-  .noscript-card { max-width: 700px; margin: 80px auto; padding: 32px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 0; }
+  .noscript-card { max-width: 700px; margin: 80px auto; padding: 32px; background: var(--color-surface); border: 1px solid var(--color-border); }
   .noscript-card h1 { font: 52px/1.05 var(--font-ui); letter-spacing: -.04em; }
 }
 
