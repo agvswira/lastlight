@@ -1,0 +1,33 @@
+@layer components {
+  /* One place for corners: pills for controls, wells inside panels, panels on the page. */
+  .status-pill, .mode-badge, .draft-status, .plan-tabs, .plan-tab, .tray-action, .text-copy, .icon-button,
+  .loading-bar, .loading-bar::before, .horizon__base, .horizon__active, .horizon__grace,
+  .header-switch-network, .header-pending, .wallet-menu summary, .wallet-account__menu button, .skip-link,
+  .network-select select { border-radius: var(--radius-control); }
+
+  .field input, .field select, .field textarea, .plans-page .plans-search .input-with-action input,
+  .wallet-error { border-radius: var(--radius-field); }
+  .input-action { border-radius: 11px; }
+
+  .inline-notice, .dialog-warning, .guardrail, .known-transaction, .draft-opt-in, .owner-context, .list-loading,
+  .timing-boundaries div, .amount-review > div, .preview-facts div, .readiness-row, .rule-columns div,
+  .recipient-mark span, .empty-state__mark, .launch-card__mark, .launch-page .launch-card__signal, .not-found__mark,
+  .wallet-help { border-radius: var(--radius-well); }
+
+  .hero__preview, .side-panel, .live-card, .proof-strip, .review-card, .draft-summary, .attention-region, .plan-row,
+  .handoff-preview, .receipt-card, .proof-layers article, .launch-card, .launch-quote, .about-cta, .locator-form,
+  .page-empty-state, .plans-empty-message, .plans-toolbar, .process-card, .faq-item, .builder-form, .policy-list,
+  .plan-allocation, .plan-advanced, .receive-allocation, .receive-advanced, .proof-advanced, .proof-technical,
+  .proof-reference, .launch-current, .launch-next, .launch-page .release-checklist li,
+  .wallet-account__menu, .wallet-menu__panel, .footer-utility__panel, .noscript-card,
+  .transaction-tray .tray-inner { border-radius: var(--radius-panel); }
+  .action-dialog, .wallet-picker { border-radius: var(--radius-stage); }
+  .wallet-account__menu button { padding-inline: 16px; }
+
+  .stepper__item button span { border-radius: 50%; }
+  input[type="checkbox"] { border-radius: 6px; }
+
+  @media (max-width: 767px) {
+    .action-dialog { border-radius: var(--radius-stage) var(--radius-stage) 0 0; }
+  }
+}
